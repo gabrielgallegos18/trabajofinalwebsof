@@ -1,0 +1,100 @@
+.acceso {
+  max-width: 32rem;
+  margin: clamp(1rem, 5vw, 4rem) auto;
+  background: var(--test-paper);
+  color: var(--test-ink);
+  border: 1px solid var(--test-line);
+}
+.acceso-cabecera {
+  padding: 1.5rem;
+  background: var(--uam-action);
+  color: var(--test-paper);
+}
+.acceso-cabecera p {
+  margin: 0 0 0.5rem;
+  font-size: 0.85rem;
+}
+.acceso-cabecera h1 {
+  margin: 0;
+  font-size: 1.65rem;
+}
+.acceso-contenido {
+  padding: 1.5rem;
+}
+.acceso h2 {
+  font-size: 1.2rem;
+  margin: 1.5rem 0;
+}
+.acceso-modos {
+  display: flex;
+  gap: 0.5rem;
+}
+.acceso button {
+  min-height: 2.75rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--uam-action);
+  background: var(--test-paper);
+  color: var(--uam-action);
+  cursor: pointer;
+}
+.acceso-modos button {
+  flex: 1;
+}
+.acceso-modos [aria-pressed='true'],
+.acceso .acceso-principal {
+  background: var(--uam-action);
+  color: var(--test-paper);
+}
+.acceso button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+.acceso fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.acceso label {
+  display: grid;
+  gap: 0.4rem;
+  margin: 1rem 0;
+}
+.acceso input {
+  min-width: 0;
+  width: 100%;
+  padding: 0.75rem;
+  font: inherit;
+  border: 1px solid var(--test-secondary);
+  background: var(--test-paper);
+  color: var(--test-ink);
+  border-radius: 0;
+}
+.acceso :is(input, button, a):focus-visible {
+  outline: 3px solid var(--uam-primary);
+  outline-offset: 3px;
+}
+.acceso .acceso-principal {
+  display: block;
+  width: 100%;
+  margin-top: 1.25rem;
+}
+.acceso-error,
+.acceso-aviso {
+  padding: 0.85rem;
+  border-left: 4px solid var(--uam-action);
+  background: var(--test-background);
+  line-height: 1.5;
+}
+.acceso-error {
+  border-left-color: var(--test-ink);
+}
+@media (max-width: 36rem) {
+  .acceso {
+    margin: 1rem;
+  }
+  .acceso-contenido,
+  .acceso-cabecera {
+    padding: 1.15rem;
+  }
+}
