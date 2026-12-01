@@ -1,0 +1,48 @@
+{
+  "fechaCorte": "2026-11-30",
+  "origen": "https://github.com/Nell16/sistema-evaluaciones",
+  "baseEjecutable": "02da56e8bfa4749b73135d107a061fc1833540b6",
+  "ramaEjecutable": "entregas/gabriel",
+  "ramasHistoricas": [
+    "historial/gen30-credenciales",
+    "historial/gen32-borrador",
+    "historial/gen06-credenciales",
+    "historial/bfa-numerico-original"
+  ],
+  "notaAutoria": "Proyecto colaborativo: el historial conserva sus autores. La aplicacion incluye dependencias y aportes del equipo; no se atribuye todo el proyecto a Gabriel.",
+  "tareas": [
+    {
+      "codigo": "GEN-30-BE",
+      "aporte": "Contratos de acceso, PBKDF2 y tokens opacos",
+      "pullRequest": "https://github.com/Nell16/sistema-evaluaciones/pull/92",
+      "demostracion": "powershell -ExecutionPolicy Bypass -File demostracion/Ejecutar.ps1 -Accion GEN30"
+    },
+    {
+      "codigo": "GEN-32-BE",
+      "aporte": "Registro, transporte de inicio/cierre de sesion, validacion y privacidad de errores",
+      "pullRequestPropio": "https://github.com/Nell16/sistema-evaluaciones/pull/93",
+      "integracionEquipo": "https://github.com/Nell16/sistema-evaluaciones/pull/142",
+      "nota": "Nelson y el equipo completaron vigencia, recuperacion persistente y otras dependencias. El borrador #93 se cerro como incorporado.",
+      "demostracion": "powershell -ExecutionPolicy Bypass -File demostracion/Ejecutar.ps1 -Accion GEN32",
+      "pendientes": [
+        "Respuesta uniforme de E16 ante una caida del transporte SMTP configurado",
+        "Coordinacion concurrente entre inicio de sesion y cambio de contrasena",
+        "La prueba de recuperacion sustituye solo el transporte de correo; no acredita entrega SMTP real"
+      ]
+    },
+    {
+      "codigo": "BFA-BE-35",
+      "antecedente": "BFA-BE-06",
+      "aporte": "Validacion del bloque numerico versionado y conteo mediante calificador compartido",
+      "pullRequest": "https://github.com/Nell16/sistema-evaluaciones/pull/94",
+      "demostracion": "powershell -ExecutionPolicy Bypass -File demostracion/Ejecutar.ps1 -Accion Numerico",
+      "limite": "40 casos de pruebas. Sin endpoint propio, baremos ni consolidacion N1/N2. Lectura historica de contexto no equivale a recalculo con historial."
+    }
+  ],
+  "archivo": {
+    "rama": "archivo/gen06-acceso-preparacion",
+    "contenido": "Preparacion antigua del frontend de acceso realizada localmente. No fue la entrega integrada por el equipo y no se mezcla con la version ejecutable principal."
+  },
+  "noImplementadoComoAportePropio": ["BFA-BE-12: recalcular conservando historial"],
+  "excluido": ["Token de ClickUp", "Configuracion privada del IDE", "Herramientas locales", "Bases de datos y datos reales", "node_modules", "backend/target"]
+}

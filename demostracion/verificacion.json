@@ -1,0 +1,44 @@
+{
+  "fechaLocal": "2026-11-30",
+  "zonaHoraria": "America/Managua",
+  "codigoBase": "02da56e8bfa4749b73135d107a061fc1833540b6",
+  "entorno": {
+    "java": "17",
+    "postgresql": "17",
+    "base": "demostracion_gabriel",
+    "puertoPostgresql": 5434,
+    "direccion": "127.0.0.1"
+  },
+  "verificacionCompleta": {
+    "comando": "powershell -ExecutionPolicy Bypass -File demostracion/Ejecutar.ps1 -Accion Todo",
+    "backend": { "pruebas": 520, "fallos": 0, "errores": 0, "omitidas": 0, "spotless": "correcto" },
+    "frontend": { "pruebas": 150, "lint": "correcto", "formato": "correcto", "typecheck": "correcto", "build": "correcto" }
+  },
+  "seleccionesPorTarea": [
+    { "accion": "GEN30", "pruebas": 47, "resultado": "BUILD SUCCESS" },
+    { "accion": "GEN32", "pruebas": 61, "resultado": "BUILD SUCCESS" },
+    { "accion": "Numerico", "pruebas": 40, "resultado": "BUILD SUCCESS" }
+  ],
+  "httpReal": {
+    "comando": "powershell -ExecutionPolicy Bypass -File demostracion/Demostrar-Acceso.ps1",
+    "apiDisponible": 200,
+    "registro": 201,
+    "registroDuplicado": 409,
+    "registroPrivilegiado": 403,
+    "claveIncorrecta": 401,
+    "inicioSesion": 200,
+    "cierreSesion": 204,
+    "tokenRevocado": 401,
+    "recuperacionSinSMTPParaExistenteYAusente": 503,
+    "confirmacionTokenInvalido": 400,
+    "frontendAcceso": 200,
+    "swagger": 200
+  },
+  "archivoFrontend": { "rama": "archivo/gen06-acceso-preparacion", "commit": "68451ea", "pruebas": 141, "lintFormatoTiposBuild": "correctos" },
+  "limites": [
+    "Los totales de la aplicacion incluyen dependencias y trabajo del equipo.",
+    "Numérico se acredita mediante pruebas del colaborador de calificacion; no tiene endpoint propio.",
+    "La recuperacion completa usa PostgreSQL y HTTP reales en las pruebas; solo el transporte de correo se sustituye.",
+    "No se certifica entrega de correo SMTP real ni se dan por resueltos los pendientes registrados en entregas.json."
+  ]
+}
